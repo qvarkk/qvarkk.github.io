@@ -27,7 +27,7 @@ about:
   slideLabel: Slide
   slides:
     - badge: "About me"
-      title: .NET Developer
+      title: C#/.NET Developer
       text: "I'm 22 years old. Looking for a remote C#/.NET developer job, or a role in Surgut. My main stack is Blazor WASM and ASP.NET Core. I also have commercial experience and study projects."
       imageAlt: Bachelor's thesis defense
     - badge: Education
