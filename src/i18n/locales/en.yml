@@ -1,0 +1,157 @@
+meta:
+  title: Ilya Shumilov
+  description: Ilya Shumilov – C#/.NET Developer.
+
+brand:
+  name: Ilya Shumilov
+
+nav:
+  label: Site sections
+  about: About Me
+  experience: Work Experience
+  projects: Projects
+  contacts: Contacts
+
+theme:
+  toDark: Switch to dark theme
+  toLight: Switch to light theme
+
+language:
+  label: Language
+  ru: RU
+  en: EN
+
+about:
+  title: About Me
+  dotsLabel: Slide navigation
+  slideLabel: Slide
+  slides:
+    - badge: "About me"
+      title: .NET Developer
+      text: "I'm 22 years old. Looking for a remote C#/.NET developer job, or a role in Surgut. My main stack is Blazor WASM and ASP.NET Core. I also have commercial experience and study projects."
+      imageAlt: Bachelor's thesis defense
+    - badge: Education
+      title: "Surgut State University: bachelor's and master's"
+      text: "Bachelor's degree in Software Engineering from Surgut State University. I'm currently in my first year of a master's program at Surgut State University in the same field."
+      imageAlt: Surgut State University building
+    - badge: "July 2026 – present"
+      title: PJSC Surgutneftegas
+      text: "I work as a C# web developer. I build web applications with Blazor WASM and ASP.NET Core: UI components, controllers and services, database queries. I implemented role-based access control integrated with the corporate authentication service."
+      imageAlt: Neftyanka
+
+experience:
+  eyebrow: Career
+  title: Work Experience
+  role: C# Web Developer
+  company: PJSC Surgutneftegas
+  period: July 2026 – present
+  summary: >-
+    I have been working at PJSC Surgutneftegas since July 2026.
+    I build web applications with Blazor WASM, covering both the client side and server logic in
+    ASP.NET Core: controllers, services, database queries, and debugging. I maintain and refactor
+    existing code, and I implemented role-based access control integrated with the
+    corporate authentication service, including roles and policies. I use Bootstrap and Radzen
+    for the UI, work with Git/GitLab, and use AI coding tools in my daily work.
+  stackTitle: Stack
+  stack:
+    - C#
+    - Blazor WASM
+    - ASP.NET Core
+    - EF Core
+    - Bootstrap
+    - Radzen
+    - Git / GitLab
+  imageAlts:
+    blazor: Blazor logo
+    csharp: C# logo
+    postgresql: PostgreSQL logo
+
+projects:
+  eyebrow: Portfolio
+  title: Projects
+  note: C# projects are currently in development.
+  stackLabel: Project stack
+  items:
+    - name: kvault + kvault-frontend
+      type: Bachelor's project
+      description: >-
+        Self-hosted knowledge base for Markdown notes, web pages and PDFs – full-text search,
+        automatic frequency tagging, S3-compatible storage and a recycle bin. The backend is a Go
+        REST API with async workers; the UI is a Vue 3 SPA. One Docker Compose stack, with
+        migrations, Swagger, hosting and security docs.
+      stack:
+        - Go
+        - Gin
+        - PostgreSQL
+        - Redis
+        - Garage S3
+        - Asynq
+        - Vue 3
+        - TypeScript
+        - Tailwind CSS
+      links:
+        - label: kvault
+          url: https://github.com/qvarkk/kvault
+        - label: kvault-frontend
+          url: https://github.com/qvarkk/kvault-frontend
+    - name: mog-traqqer
+      type: Master's assignment
+      description: >-
+        Offline- and Mobile-first PWA for tracking strength-training progress. React 19 + TypeScript
+        on the front end with an IndexedDB outbox and batched sync; a Go gateway with gRPC services,
+        JWT auth and PostgreSQL on the back end.
+      stack:
+        - React 19
+        - TypeScript
+        - PWA
+        - Dexie
+        - TanStack Query
+        - Go
+        - gRPC
+        - PostgreSQL
+        - Docker
+      links:
+        - label: mog-traqqer
+          url: https://github.com/qvarkk/mog-traqqer
+    - name: anapa2006
+      type: Telegram bot
+      description: >-
+        Telegram bot that automates channel management. It pulls source channels through RSSHub,
+        prepares and schedules posts, caches media, and manages channels plus owner/admin access.
+        Go + SQLite, Docker Compose, automatic migrations and CI.
+      stack:
+        - Go
+        - Telegram Bot API
+        - SQLite
+        - RSSHub
+        - Docker Compose
+        - GitHub Actions
+      links:
+        - label: anapa2006
+          url: https://github.com/qvarkk/anapa2006
+
+contacts:
+  eyebrow: Get in touch
+  title: Contacts
+  lead: Open to .NET developer opportunities.
+  items:
+    - key: email
+      label: Email
+      value: ShumilovID@tutamail.com
+      href: mailto:ShumilovID@tutamail.com
+      iconAlt: Email icon
+    - key: telegram
+      label: Telegram
+      value: "@qvarkk"
+      href: https://t.me/qvarkk
+      iconAlt: Telegram icon
+    - key: github
+      label: GitHub
+      value: "@qvarkk"
+      href: https://github.com/qvarkk
+      iconAlt: GitHub icon
+    - key: location
+      label: Location
+      value: Surgut, Russia
+      href: https://www.google.com/maps/search/surgut
+      iconAlt: Location icon

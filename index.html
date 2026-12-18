@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Портфолио Ильи Шумилова — C#/.NET разработчика из Сургута."
+    />
+    <meta name="theme-color" content="#f6f4fa" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Илья Шумилов — портфолио</title>
+    <script>
+      // Ставим тему до первой отрисовки, чтобы не было вспышки светлой темы.
+      (function () {
+        try {
+          var theme = localStorage.getItem('portfolio-theme');
+          if (theme !== 'light' && theme !== 'dark') {
+            theme = window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+          }
+          document.documentElement.dataset.theme = theme;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

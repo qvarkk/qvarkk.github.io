@@ -1,0 +1,157 @@
+meta:
+  title: Шумилов Илья
+  description: Шумилов Илья – Разработчик на C#.
+
+brand:
+  name: Шумилов Илья
+
+nav:
+  label: Разделы сайта
+  about: Обо мне
+  experience: Опыт работы
+  projects: Проекты
+  contacts: Контакты
+
+theme:
+  toDark: Включить темную тему
+  toLight: Включить светлую тему
+
+language:
+  label: Язык
+  ru: RU
+  en: EN
+
+about:
+  title: Обо мне
+  dotsLabel: Навигация по слайдам
+  slideLabel: Слайд
+  slides:
+    - badge: "Обо мне"
+      title: .NET Разработчик
+      text: "Мне 22 года. Ищу удаленную работу C#/.NET-разработчика или вариант в Сургуте. Основной стек Blazor WASM и ASP.NET Core. Есть коммерческий опыт и учебные проекты."
+      imageAlt: Защита бакалаврской работы
+    - badge: Образование
+      title: "СурГУ: бакалавриат и магистратура"
+      text: "Бакалавр по направлению «Программная инженерия» в Сургутском государственном университете. Сейчас учусь в магистратуре СурГУ на первом курсе по тому же направлению."
+      imageAlt: Здание Сургутского государственного университета
+    - badge: "Июль 2026 – сейчас"
+      title: ПАО «Сургутнефтегаз»
+      text: "Работаю в веб-разработке C# программистом. Разрабатываю на Blazor WASM и ASP.NET Core: компоненты интерфейса, контроллеры и сервисы, запросы к базе данных. Реализовал ролевую модель доступа с интеграцией с корпоративным сервисом авторизации."
+      imageAlt: Нефтянка
+
+experience:
+  eyebrow: Карьера
+  title: Опыт работы
+  role: Веб-разработчик C#
+  company: ПАО «Сургутнефтегаз»
+  period: Июль 2026 – настоящее время
+  summary: >-
+    Работаю в ПАО «Сургутнефтегаз» с июля 2026 года.
+    Разрабатываю веб-приложения на Blazor WASM – делаю и клиентскую часть, и серверную логику
+    на ASP.NET Core: контроллеры, сервисы, запросы к базе данных и отладку. Поддерживаю и
+    рефакторю существующий код, а также реализовал ролевую модель доступа с
+    интеграцией с корпоративным сервисом авторизации, ролями и политиками. В интерфейсах
+    использую Bootstrap и Radzen, работаю с Git/GitLab и AI-инструментами для разработки.
+  stackTitle: Стек
+  stack:
+    - C#
+    - Blazor WASM
+    - ASP.NET Core
+    - EF Core
+    - Bootstrap
+    - Radzen
+    - Git / GitLab
+  imageAlts:
+    blazor: Логотип Blazor
+    csharp: Логотип C#
+    postgresql: Логотип PostgreSQL
+
+projects:
+  eyebrow: Портфолио
+  title: Проекты
+  note: C#-проекты сейчас в разработке.
+  stackLabel: Стек проекта
+  items:
+    - name: kvault + kvault-frontend
+      type: Дипломный проект бакалавриата
+      description: >-
+        Self-hosted база знаний для заметок в Markdown, веб-страниц и PDF: полнотекстовый поиск,
+        автоматическое тегирование по частоте, S3-совместимое хранилище и корзина. Бэкенд –
+        REST API на Go с асинхронными воркерами, интерфейс – SPA на Vue 3. Один Docker Compose
+        стек, миграции, Swagger, документация по хостингу и безопасности.
+      stack:
+        - Go
+        - Gin
+        - PostgreSQL
+        - Redis
+        - Garage S3
+        - Asynq
+        - Vue 3
+        - TypeScript
+        - Tailwind CSS
+      links:
+        - label: kvault
+          url: https://github.com/qvarkk/kvault
+        - label: kvault-frontend
+          url: https://github.com/qvarkk/kvault-frontend
+    - name: mog-traqqer
+      type: Магистерское задание
+      description: >-
+        Offline- и mobile-first PWA для отслеживания прогресса в силовых тренировках. Внешний
+        интерфейс на React 19 + TypeScript с IndexedDB outbox и пакетной синхронизацией; бэкенд –
+        Go-шлюз с gRPC-сервисами, JWT-авторизацией и PostgreSQL.
+      stack:
+        - React 19
+        - TypeScript
+        - PWA
+        - Dexie
+        - TanStack Query
+        - Go
+        - gRPC
+        - PostgreSQL
+        - Docker
+      links:
+        - label: mog-traqqer
+          url: https://github.com/qvarkk/mog-traqqer
+    - name: anapa2006
+      type: Telegram-бот
+      description: >-
+        Telegram-бот, автоматизирующий управление каналом. Получает исходные каналы через RSSHub,
+        готовит и планирует посты, кеширует медиа и управляет каналами, а также доступом владельца
+        и администраторов. Go + SQLite, Docker Compose, автоматические миграции и CI.
+      stack:
+        - Go
+        - Telegram Bot API
+        - SQLite
+        - RSSHub
+        - Docker Compose
+        - GitHub Actions
+      links:
+        - label: anapa2006
+          url: https://github.com/qvarkk/anapa2006
+
+contacts:
+  eyebrow: Связаться
+  title: Контакты
+  lead: Открыт к предложениям о работе на позиции .NET-разработчика.
+  items:
+    - key: email
+      label: Email
+      value: ShumilovID@tutamail.com
+      href: mailto:ShumilovID@tutamail.com
+      iconAlt: Иконка email
+    - key: telegram
+      label: Telegram
+      value: "@qvarkk"
+      href: https://t.me/qvarkk
+      iconAlt: Иконка Telegram
+    - key: github
+      label: GitHub
+      value: "@qvarkk"
+      href: https://github.com/qvarkk
+      iconAlt: Иконка GitHub
+    - key: location
+      label: Город
+      value: Россия, г. Сургут
+      href: https://www.google.com/maps/search/surgut
+      iconAlt: Иконка геолокации
